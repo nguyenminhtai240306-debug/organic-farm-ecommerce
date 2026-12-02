@@ -1,0 +1,25 @@
+# Environment files
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Logs
+backend/storage/logs/*.log
+*.log
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Cache
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+backend/storage/framework/views/*.php
+backend/public/uploads/
+
+# OS Files
+.DS_Store
+Thumbs.db
